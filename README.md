@@ -1,2 +1,2 @@
-# imr
-institude of jalgoan
+# IMR
+institute of jalgaon
